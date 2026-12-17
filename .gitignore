@@ -1,0 +1,10 @@
+# Device-specific configuration and secrets
+*.local.nu
+Secrets.nu
+
+# Nushell history and SQLite sidecar files
+history.txt
+history.sqlite3*
+
+# macOS Finder metadata
+.DS_Store
